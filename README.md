@@ -14,6 +14,7 @@ Things to look at for tomorrow:
 - Seeing how to change text size even more on different screens
 - Asking research buddies for their research to put on pages
 - Thinking of an appropriate color scheme to add
+- Add a favicon cause why not
 
 -------------------------------------------------------------------------------
 
